@@ -14,23 +14,23 @@ Internal: Teacher, Client
 * What is the timeframe for the project? What are the most important dates?
 Tiemframe: 1 month, or 4 weeks 
 Dates: 
-Meeting Dates - TBD
-Planning Stage Completion - Sunday
+
+Meeting 1: Gathering Client Requirements (Complete)
+Meeting 2: Demonstrating the prototype & algorithm  for further feedback
+Meeting 3: Mid-way check-in before full implementation
+Meeting 4: Testing & feedback 
+
+Planning Stage Completion - BY Sunday, January 5th 
 (Requirements Analysis, Design) 
+
 Execution - TBD
 Testing/Monitoring - TBD 
-Closing - January 20th
+Closing - January 18th
 
 
+TO-DO:
+- Come up with a team name/logo (Around 10 mins)
+- Decide on teamwork dates (3 check-ins a week?)
+- Decide on meeting dates (Once a week)
 
-
-
-
-
-Feature Requirements
-* Reading reminders 
-* Enter books currently reading 
-* List of books to read and completed
-* Announcement board  (next meeting dates, locations, zoom links)
-* Open up reading notes 
-* 
+-> Use this information to create a general project outline. Specific dates will be used within the repo's to-do calendar view. 
