@@ -1,3 +1,9 @@
+# FEATURE 0: SIGN UP/LOGIN 
+## Conditional statements, data storage, file I/O
+* Members first have to create an account as a 'Member' 
+-> Only one administrator's login info is pre-recognized -> can set other people as administrators only
+
+
 # FEATURE 1: READING REMINDERS
 ## Concepts used: Conditional statements, data storage 
 * Pinned/main message on the discussion board showing the next reading deadline (+ add a timezone converter?) 
