@@ -30,3 +30,8 @@
 ## File I/O, OOP
 * Connect to the book object 
 * Open up & take reading notes, save for later access
+
+
+
+For more complicated data storage (not just simple text), a database is required in order for the data to not disappear once opened. 
+We can do this using SQLite.
