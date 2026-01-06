@@ -16,7 +16,7 @@ Tiemframe: 1 month, or 4 weeks
 Dates: 
 
 Meeting 1: Gathering Client Requirements (Complete)
-Meeting 2: Demonstrating the prototype & algorithm  for further feedback
+Meeting 2: Demonstrating the prototype & algorithm  for further feedback (Complete on Jan 2nd)
 Meeting 3: Mid-way check-in before full implementation
 Meeting 4: Testing & feedback 
 
