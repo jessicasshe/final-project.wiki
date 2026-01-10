@@ -1,0 +1,9 @@
+## FEATURE: Create Book for Book Club 
+Notes: When the user wants to add a new book into the club for them to track and others to find (that other members are reading), here is how book uniqueness is handled:
+
+--> Books can have different covers, number of pages, despite the same author and title because of different editions and formats (hardcover, paperback, special anniversary). 
+--> Only handle when all column values are exact. 
+
+--> When the user wants to add an existing Book Club book into their OWN collection (UserBooks), the database operator must check that all the column values are UNIQUE.  
+
+Therefore we cannot use unique constraints but have to use conditions 
