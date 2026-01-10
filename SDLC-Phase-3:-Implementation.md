@@ -7,3 +7,5 @@ Notes: When the user wants to add a new book into the club for them to track and
 --> When the user wants to add an existing Book Club book into their OWN collection (UserBooks), the database operator must check that all the column values are UNIQUE.  
 
 Therefore we cannot use unique constraints but have to use conditions 
+
+## ALL WINDOW FEATURES: Have error messages show up as popups 
