@@ -9,3 +9,7 @@ Notes: When the user wants to add a new book into the club for them to track and
 Therefore we cannot use unique constraints but have to use conditions 
 
 ## ALL WINDOW FEATURES: Have error messages show up as popups 
+
+## FEATURE 2: BOOK COLLECTION LIST OVERVIEW
+-> The current overview has 3 lists that only show the book names in a Jlist.
+-> Want to make it more interactive by showing the Book Image (Less wide, leftmost column) and then a longer column with the book name and author 
