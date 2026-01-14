@@ -6,7 +6,7 @@ Notes: When the user wants to add a new book into the club for them to track and
 
 --> When the user wants to add an existing Book Club book into their OWN collection (UserBooks), the database operator must check that all the column values are UNIQUE.  
 
-Therefore we cannot use unique constraints but have to use conditions 
+--> Add a warning message when the user saves details, to let them know that all club members can freely edit and find the books anyone is reading in the club
 
 ## ALL WINDOW FEATURES: Have error messages show up as popups 
 
