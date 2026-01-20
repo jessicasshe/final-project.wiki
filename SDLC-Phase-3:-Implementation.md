@@ -20,6 +20,7 @@ Notes: When the user wants to add a new book into the club for them to track and
 ## FEATURE: SINGLE BOOK OVERVIEW
 --> Some buttons displayable if a UserBook 
 --> Options to add/remove from collection, edit basic info, change reading progress, open reading notes 
+--> Images currently aren't to scale.
 
 ## FEATURE: READING NOTE OVERVIEW
 --> Shows a list of chapters that have reading notes created. 
