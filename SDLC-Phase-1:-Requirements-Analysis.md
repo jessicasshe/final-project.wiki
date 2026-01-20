@@ -27,7 +27,7 @@
 * Each post has a type, similar to Reddit (ex. Deadline, Discussion, General, Reminder)
 
 # FEATURE 4: READING NOTES
-## File I/O, OOP
+## Collections, OOP, Databases
 * Connect to the book object 
 * Open up & take reading notes, save for later access
 
