@@ -11,3 +11,7 @@ Key areas:
 * Loops
 * Object references 
 
+
+1. Black-box testing: Using UI 
+- Book cover not changing in SingleBookInfo window 
+- Failed to save book, but usersbooks still updated 
