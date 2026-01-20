@@ -11,4 +11,3 @@ https://lucid.app/lucidchart/4e979577-b21f-4133-8321-0977361999e3/edit?viewport_
 
 Flowchart:
 
-https://lucid.app/lucidchart/6b0fb802-b935-45d9-aa56-463bae1ce61d/edit?invitationId=inv_4688b657-9348-4c41-a3a9-5a92e5dbf8f8
