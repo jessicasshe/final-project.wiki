@@ -15,11 +15,22 @@ Notes: When the user wants to add a new book into the club for them to track and
 -> Want to make it more interactive by showing the Book Image (Less wide, leftmost column) and then a longer column with the book name and author, but may not have time to implement for the current iteration.
 
 ## FEATURE: SEARCH BOOKS
+--> User can search by author or by title. 
 
 ## FEATURE: SINGLE BOOK OVERVIEW
+--> Some buttons displayable if a UserBook 
+--> Options to add/remove from collection, edit basic info, change reading progress, open reading notes 
 
 ## FEATURE: READING NOTE OVERVIEW
+--> Shows a list of chapters that have reading notes created. 
+--> Able to sort by Ascending/Descending, search and open new notes.
 
 ## FEATURE: SINGLE NOTE OVERVIEW
+--> User can edit the text box. Shows a last edited date stamp. Save and delete buttons available. 
+
 
 ## FEATURE: ANNOUNCEMENTS BOARD 
+--> Admin can edit meeting links and the announcement displayed.
+
+## FEATURE: READING STREAK 
+--> User gets a popup when navigating to their book list asking if they read their book today. 
