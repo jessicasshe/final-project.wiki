@@ -13,5 +13,9 @@ Key areas:
 
 
 1. Black-box testing: Using UI 
-- Book cover not changing in SingleBookInfo window 
-- Failed to save book, but usersbooks still updated 
+- Book cover not changing in SingleBookInfo window -> fixed
+- Failed to save book, but usersbooks still updated -> fixed
+- Book & author weren't seen as a unique index pair -> fixed
+
+2. Unit Testing
+https://docs.google.com/spreadsheets/d/1rfjzZQlDCKXzIOENFWPYoZHvTPobdfxtVPhkJfHE-fo/edit?gid=0#gid=0
