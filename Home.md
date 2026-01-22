@@ -11,7 +11,7 @@ https://lucid.app/lucidchart/4e979577-b21f-4133-8321-0977361999e3/edit?viewport_
 
 Flowchart:
 
-https://www.canva.com/design/DAG-aaHE03U/m17FONFKU3kyFl9KWEuuZQ/edit?utm_content=DAG-aaHE03U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+https://drive.google.com/drive/folders/1bOILu9re38GlyUabcVSXPgkib8lgeaZB?usp=sharing
 
 Daily Log:
 
